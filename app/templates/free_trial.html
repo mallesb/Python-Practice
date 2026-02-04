@@ -1,0 +1,335 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>Try {{ config.COMPANY_NAME }} Free for 30 Days</h1>
+        <p>Experience our premium recruitment services at no cost</p>
+    </div>
+</section>
+
+<!-- Trial Introduction -->
+<section class="trial-intro">
+    <div class="container">
+        <div class="intro-content">
+            <h2>Start Your Free Trial Today</h2>
+            <p>
+                Join hundreds of companies that trust {{ config.COMPANY_NAME }} for their IT recruitment needs. 
+                Get full access to our premium services for 30 days, absolutely free. No credit card required.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Trial Features -->
+<section class="trial-features">
+    <div class="container">
+        <h2>What's Included in Your Free Trial</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-user-check"></i>
+                </div>
+                <h3>Candidate Screening</h3>
+                <p>Access to our comprehensive candidate database with advanced screening and filtering tools</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+                <h3>Analytics Dashboard</h3>
+                <p>Track recruitment metrics, candidate quality, and hiring pipeline performance in real-time</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3>Direct Outreach</h3>
+                <p>Send unlimited job postings and communicate directly with qualified IT professionals</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3>24/7 Support</h3>
+                <p>Get dedicated support from our recruitment specialists available around the clock</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-file-export"></i>
+                </div>
+                <h3>Export & Reports</h3>
+                <p>Generate detailed reports and export candidate information in multiple formats</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <h3>Enterprise Security</h3>
+                <p>Bank-level encryption and data protection to keep your recruitment data secure</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trial Benefits -->
+<section class="trial-benefits">
+    <div class="container">
+        <h2>Why Choose Our Free Trial?</h2>
+        <div class="benefits-list">
+            <div class="benefit-item">
+                <div class="benefit-check">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="benefit-content">
+                    <h4>No Credit Card Required</h4>
+                    <p>Start your trial immediately without entering any payment information</p>
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-check">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="benefit-content">
+                    <h4>Full Feature Access</h4>
+                    <p>Try all premium features available in our paid plans</p>
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-check">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="benefit-content">
+                    <h4>No Automatic Charge</h4>
+                    <p>Trial automatically expires after 30 days with no charges if you choose not to continue</p>
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-check">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="benefit-content">
+                    <h4>Dedicated Onboarding</h4>
+                    <p>Our team will help you get started and maximize your trial experience</p>
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-check">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="benefit-content">
+                    <h4>Expert Consultation</h4>
+                    <p>Get personalized recruitment strategy consultation from our specialists</p>
+                </div>
+            </div>
+            
+            <div class="benefit-item">
+                <div class="benefit-check">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="benefit-content">
+                    <h4>Flexible Upgrade</h4>
+                    <p>Upgrade to a paid plan anytime during your trial period</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Plans (Post-Trial) -->
+<section class="trial-pricing">
+    <div class="container">
+        <h2>Simple, Transparent Pricing After Your Trial</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Starter</h3>
+                <div class="price">
+                    <span class="amount">$299</span>
+                    <span class="period">/month</span>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Up to 5 active job postings</li>
+                    <li><i class="fas fa-check"></i> Access to 10,000+ candidates</li>
+                    <li><i class="fas fa-check"></i> Basic analytics</li>
+                    <li><i class="fas fa-check"></i> Email support</li>
+                </ul>
+                <button class="btn btn-secondary">Choose Plan</button>
+            </div>
+            
+            <div class="pricing-card featured">
+                <div class="badge">Most Popular</div>
+                <h3>Professional</h3>
+                <div class="price">
+                    <span class="amount">$599</span>
+                    <span class="period">/month</span>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Unlimited job postings</li>
+                    <li><i class="fas fa-check"></i> Full candidate database access</li>
+                    <li><i class="fas fa-check"></i> Advanced analytics</li>
+                    <li><i class="fas fa-check"></i> Priority support</li>
+                    <li><i class="fas fa-check"></i> API access</li>
+                </ul>
+                <button class="btn btn-primary">Choose Plan</button>
+            </div>
+            
+            <div class="pricing-card">
+                <h3>Enterprise</h3>
+                <div class="price">
+                    <span class="amount">Custom</span>
+                    <span class="period">Pricing</span>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Everything in Professional</li>
+                    <li><i class="fas fa-check"></i> Dedicated account manager</li>
+                    <li><i class="fas fa-check"></i> Custom integrations</li>
+                    <li><i class="fas fa-check"></i> White-label options</li>
+                    <li><i class="fas fa-check"></i> 24/7 phone support</li>
+                </ul>
+                <button class="btn btn-secondary">Contact Sales</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trial Registration Form -->
+<section class="trial-registration">
+    <div class="container">
+        <div class="registration-wrapper">
+            <h2>Start Your Free 30-Day Trial</h2>
+            <form class="trial-form">
+                <div class="form-group">
+                    <label for="company-name">Company Name *</label>
+                    <input type="text" id="company-name" name="company_name" required placeholder="Your Company Name">
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="first-name">First Name *</label>
+                        <input type="text" id="first-name" name="first_name" required placeholder="First Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name *</label>
+                        <input type="text" id="last-name" name="last_name" required placeholder="Last Name">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Work Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="your.email@company.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567">
+                </div>
+                
+                <div class="form-group">
+                    <label for="company-size">Company Size *</label>
+                    <select id="company-size" name="company_size" required>
+                        <option value="">Select company size</option>
+                        <option value="1-50">1-50 employees</option>
+                        <option value="51-200">51-200 employees</option>
+                        <option value="201-1000">201-1000 employees</option>
+                        <option value="1000+">1000+ employees</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="industry">Industry</label>
+                    <select id="industry" name="industry">
+                        <option value="">Select industry</option>
+                        <option value="technology">Technology</option>
+                        <option value="finance">Finance</option>
+                        <option value="healthcare">Healthcare</option>
+                        <option value="retail">Retail</option>
+                        <option value="manufacturing">Manufacturing</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Tell us about your recruitment needs</label>
+                    <textarea id="message" name="message" rows="4" placeholder="What are you looking to hire for?"></textarea>
+                </div>
+                
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the terms and conditions and privacy policy</label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-large">Start My Free Trial</button>
+                <p class="form-note">No credit card required. Trial valid for 30 days.</p>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Trial FAQs -->
+<section class="trial-faqs">
+    <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faqs-grid">
+            <div class="faq-item">
+                <h4>How long is the free trial?</h4>
+                <p>The free trial lasts for 30 days from the date you sign up. You'll have full access to all premium features during this period.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Do I need a credit card to sign up?</h4>
+                <p>No! We don't require a credit card to start your free trial. Simply fill out the registration form and you're ready to go.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>What happens when my trial ends?</h4>
+                <p>When your 30-day trial ends, your account will automatically downgrade to our free plan. We won't charge you unless you choose to upgrade.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Can I upgrade during the trial?</h4>
+                <p>Absolutely! You can upgrade to a paid plan at any time during your trial. You'll only pay a prorated amount for the remaining days.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Can I get a refund after the trial?</h4>
+                <p>If you upgrade to a paid plan and are not satisfied within the first 14 days, we offer a full refund. No questions asked.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Can I use the trial for multiple positions?</h4>
+                <p>Yes! During your trial, you can post multiple job positions and access our full candidate database for all your hiring needs.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Is my data secure during the trial?</h4>
+                <p>Absolutely. We use bank-level encryption and follow industry best practices to protect your data. Your security is our priority.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Who should I contact for support?</h4>
+                <p>Our support team is available 24/7. You can reach us via email, phone, or live chat. We're here to help you succeed!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="trial-cta">
+    <div class="container">
+        <h2>Ready to Transform Your Recruitment?</h2>
+        <p>Join the leading companies using {{ config.COMPANY_NAME }} to build their IT teams faster and smarter.</p>
+        <a href="#trial-registration" class="btn btn-primary btn-large">Start Your Free Trial Now</a>
+    </div>
+</section>
+
+{% endblock %}
