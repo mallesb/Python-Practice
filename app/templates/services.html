@@ -1,0 +1,191 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>Our Services</h1>
+        <p>Comprehensive IT recruitment solutions tailored to your needs</p>
+    </div>
+</section>
+
+<!-- Services Introduction -->
+<section class="services-intro">
+    <div class="container">
+        <div class="intro-content">
+            <h2>What We Offer</h2>
+            <p>
+                At {{ config.COMPANY_NAME }}, we provide end-to-end IT recruitment services designed to meet 
+                the diverse needs of modern organizations. Whether you need permanent placements, contract staff, 
+                or executive-level talent, we have the expertise and resources to deliver exceptional results.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Main Services -->
+<section class="services-main">
+    <div class="container">
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <h3>Permanent Placement</h3>
+                <p>
+                    Find the perfect full-time employees for your organization. We handle the entire 
+                    recruitment process from sourcing to onboarding.
+                </p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Comprehensive candidate screening</li>
+                    <li><i class="fas fa-check"></i> Cultural fit assessment</li>
+                    <li><i class="fas fa-check"></i> Salary negotiation support</li>
+                    <li><i class="fas fa-check"></i> Onboarding assistance</li>
+                </ul>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3>Contract Staffing</h3>
+                <p>
+                    Access skilled IT professionals for project-based work or temporary assignments. 
+                    Flexible solutions for your dynamic needs.
+                </p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Rapid deployment</li>
+                    <li><i class="fas fa-check"></i> Flexible engagement terms</li>
+                    <li><i class="fas fa-check"></i> Contract-to-hire options</li>
+                    <li><i class="fas fa-check"></i> Administrative support</li>
+                </ul>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <h3>Executive Search</h3>
+                <p>
+                    Specialized recruitment for C-level and senior leadership positions. Discreet and 
+                    thorough search process for critical roles.
+                </p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Confidential searches</li>
+                    <li><i class="fas fa-check"></i> Extensive market research</li>
+                    <li><i class="fas fa-check"></i> Executive assessment</li>
+                    <li><i class="fas fa-check"></i> Competitive analysis</li>
+                </ul>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-project-diagram"></i>
+                </div>
+                <h3>Project-Based Hiring</h3>
+                <p>
+                    Build complete project teams with the right skill mix for your specific initiatives. 
+                    End-to-end team assembly services.
+                </p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Team composition planning</li>
+                    <li><i class="fas fa-check"></i> Skills matrix development</li>
+                    <li><i class="fas fa-check"></i> Coordinated hiring</li>
+                    <li><i class="fas fa-check"></i> Team integration support</li>
+                </ul>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>Talent Sourcing</h3>
+                <p>
+                    Proactive identification and engagement of passive candidates. Build your talent 
+                    pipeline for future needs.
+                </p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Market mapping</li>
+                    <li><i class="fas fa-check"></i> Passive candidate engagement</li>
+                    <li><i class="fas fa-check"></i> Talent pool development</li>
+                    <li><i class="fas fa-check"></i> Employer branding support</li>
+                </ul>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-cogs"></i>
+                </div>
+                <h3>Recruitment Consulting</h3>
+                <p>
+                    Strategic advisory services to optimize your recruitment processes and talent 
+                    acquisition strategies.
+                </p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Process optimization</li>
+                    <li><i class="fas fa-check"></i> Market insights</li>
+                    <li><i class="fas fa-check"></i> Compensation benchmarking</li>
+                    <li><i class="fas fa-check"></i> Recruitment training</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Technology Focus Areas -->
+<section class="tech-focus">
+    <div class="container">
+        <h2 class="section-title">Technology Specializations</h2>
+        <p class="section-subtitle">We recruit across all major technology domains</p>
+        
+        <div class="tech-grid">
+            <div class="tech-item">
+                <i class="fas fa-code"></i>
+                <h4>Software Development</h4>
+                <p>Full-stack, Frontend, Backend, Mobile</p>
+            </div>
+            
+            <div class="tech-item">
+                <i class="fas fa-cloud"></i>
+                <h4>Cloud & DevOps</h4>
+                <p>AWS, Azure, GCP, Kubernetes</p>
+            </div>
+            
+            <div class="tech-item">
+                <i class="fas fa-database"></i>
+                <h4>Data & Analytics</h4>
+                <p>Data Science, ML, BI, Big Data</p>
+            </div>
+            
+            <div class="tech-item">
+                <i class="fas fa-shield-alt"></i>
+                <h4>Cybersecurity</h4>
+                <p>Security Engineers, Analysts, Architects</p>
+            </div>
+            
+            <div class="tech-item">
+                <i class="fas fa-network-wired"></i>
+                <h4>Infrastructure</h4>
+                <p>Network, Systems, IT Operations</p>
+            </div>
+            
+            <div class="tech-item">
+                <i class="fas fa-chart-bar"></i>
+                <h4>Product & Leadership</h4>
+                <p>CTOs, VPs, Product Managers</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Let's Discuss Your Hiring Needs</h2>
+            <p>Our team is ready to help you find the perfect talent for your organization.</p>
+            <a href="{{ url_for('main.contact') }}" class="btn btn-primary btn-lg">Get Started</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

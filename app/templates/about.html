@@ -1,0 +1,146 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>About Us</h1>
+        <p>Learn more about our company and mission</p>
+    </div>
+</section>
+
+<!-- About Content -->
+<section class="about-content">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2>Who We Are</h2>
+                <p>
+                    {{ config.COMPANY_NAME }} is a leading IT recruiting consulting firm dedicated to bridging 
+                    the gap between exceptional technology talent and forward-thinking organizations. Founded 
+                    in 2016, we have built our reputation on delivering high-quality recruitment solutions that 
+                    drive business success.
+                </p>
+                <p>
+                    Our team of experienced recruiters brings deep industry knowledge and extensive networks 
+                    across all technology domains. We understand that finding the right talent is critical to 
+                    your organization's success, and we're committed to making that process seamless and effective.
+                </p>
+            </div>
+            <div class="about-image">
+                <div class="image-placeholder">
+                    <i class="fas fa-building"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mission & Vision -->
+<section class="mission-vision">
+    <div class="container">
+        <div class="mv-grid">
+            <div class="mv-card">
+                <div class="mv-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h3>Our Mission</h3>
+                <p>
+                    To connect exceptional IT professionals with organizations where they can thrive, 
+                    creating lasting partnerships that drive innovation and success for all parties involved.
+                </p>
+            </div>
+            
+            <div class="mv-card">
+                <div class="mv-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <h3>Our Vision</h3>
+                <p>
+                    To be the most trusted and innovative IT recruiting partner, recognized for our commitment 
+                    to excellence, integrity, and transformative talent solutions.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Values Section -->
+<section class="values">
+    <div class="container">
+        <h2 class="section-title">Our Core Values</h2>
+        <div class="values-grid">
+            <div class="value-item">
+                <i class="fas fa-check-circle"></i>
+                <h4>Integrity</h4>
+                <p>We operate with transparency and honesty in all our dealings.</p>
+            </div>
+            
+            <div class="value-item">
+                <i class="fas fa-star"></i>
+                <h4>Excellence</h4>
+                <p>We strive for the highest standards in everything we do.</p>
+            </div>
+            
+            <div class="value-item">
+                <i class="fas fa-lightbulb"></i>
+                <h4>Innovation</h4>
+                <p>We embrace new ideas and technologies to serve our clients better.</p>
+            </div>
+            
+            <div class="value-item">
+                <i class="fas fa-hands-helping"></i>
+                <h4>Partnership</h4>
+                <p>We build long-term relationships based on trust and mutual success.</p>
+            </div>
+            
+            <div class="value-item">
+                <i class="fas fa-user-shield"></i>
+                <h4>Respect</h4>
+                <p>We value and respect every individual's unique talents and perspectives.</p>
+            </div>
+            
+            <div class="value-item">
+                <i class="fas fa-trophy"></i>
+                <h4>Results</h4>
+                <p>We are committed to delivering measurable outcomes for our clients.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Team Section -->
+<section class="team">
+    <div class="container">
+        <h2 class="section-title">Our Leadership Team</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <div class="member-photo">
+                    <i class="fas fa-user"></i>
+                </div>
+                <h4>John Anderson</h4>
+                <p class="member-role">Chief Executive Officer</p>
+                <p class="member-bio">20+ years of experience in technology recruitment and talent management.</p>
+            </div>
+            
+            <div class="team-member">
+                <div class="member-photo">
+                    <i class="fas fa-user"></i>
+                </div>
+                <h4>Sarah Martinez</h4>
+                <p class="member-role">VP of Operations</p>
+                <p class="member-bio">Expert in optimizing recruitment processes and client relationships.</p>
+            </div>
+            
+            <div class="team-member">
+                <div class="member-photo">
+                    <i class="fas fa-user"></i>
+                </div>
+                <h4>Michael Chen</h4>
+                <p class="member-role">Head of Technology Recruitment</p>
+                <p class="member-bio">Specialized in placing senior-level technology professionals.</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

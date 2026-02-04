@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to {{ config.COMPANY_NAME }}</h1>
+            <p class="hero-subtitle">{{ config.COMPANY_TAGLINE }}</p>
+            <p class="hero-description">
+                We specialize in connecting exceptional IT professionals with innovative companies. 
+                Let us help you find the perfect match for your organization's technology needs.
+            </p>
+            <div class="hero-buttons">
+                <a href="{{ url_for('main.services') }}" class="btn btn-primary">Our Services</a>
+                <a href="{{ url_for('main.contact') }}" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <div class="container">
+        <h2 class="section-title">Why Choose Us</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Expert Network</h3>
+                <p>Access to a vast network of qualified IT professionals across all technology domains.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3>Fast Placement</h3>
+                <p>Quick turnaround times to fill your critical technology positions efficiently.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3>Personalized Service</h3>
+                <p>Dedicated recruiters who understand your unique business needs and culture.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Proven Results</h3>
+                <p>Track record of successful placements with high retention rates.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Successful Placements</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">200+</div>
+                <div class="stat-label">Partner Companies</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">95%</div>
+                <div class="stat-label">Client Satisfaction</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Ready to Find Your Next IT Talent?</h2>
+            <p>Let's discuss how we can help you build your dream team.</p>
+            <a href="{{ url_for('main.contact') }}" class="btn btn-primary btn-lg">Contact Us Today</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
