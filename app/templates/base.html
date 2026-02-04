@@ -37,6 +37,9 @@
                     <li><a href="{{ url_for('main.services') }}" class="{% if request.endpoint == 'main.services' %}active{% endif %}">Services</a></li>
                     <li><a href="{{ url_for('main.contact') }}" class="{% if request.endpoint == 'main.contact' %}active{% endif %}">Contact</a></li>
                     <li><a href="{{ url_for('main.careers') }}" class="{% if request.endpoint == 'main.careers' %}active{% endif %}">Careers</a></li>
+                    <li><a href="{{ url_for('main.free_trial') }}" class="{% if request.endpoint == 'main.free_trial' %}active{% endif %} btn-trial">Free Trial</a></li>
+                    <!-- In navbar -->
+                    <a href="/new-page">New Page</a>
                 </ul>
             </div>
         </div>
@@ -86,6 +89,7 @@
                         <li><a href="{{ url_for('main.services') }}">Services</a></li>
                         <li><a href="{{ url_for('main.contact') }}">Contact</a></li>
                         <li><a href="{{ url_for('main.careers') }}">Careers</a></li>
+                        <li><a href="{{ url_for('main.free_trial') }}">Free Trial</a></li>
                     </ul>
                 </div>
                 

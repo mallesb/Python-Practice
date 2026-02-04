@@ -1,3 +1,4 @@
+
 """
 Main entry point for the IT Recruiting Web Application
 """

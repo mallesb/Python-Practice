@@ -60,3 +60,13 @@ def internal_error(error):
 def careers():
     """Render the careers page"""
     return render_template('careers.html', title='Careers')
+
+
+@main.route('/new-page')
+def new_page():
+    return render_template('new_page.html')
+
+@main.route('/free-trial')
+def free_trial():
+    """Render the free trial page"""
+    return render_template('free_trial.html', title='Free Trial')
